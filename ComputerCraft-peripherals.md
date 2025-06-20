@@ -1,4 +1,4 @@
-Create: Propulsion 0.2.0 and further versions adds compatibility with ComputerCraft: Tweaked.
+Create: Propulsion 0.2.0 and further versions add compatibility with ComputerCraft: Tweaked.
 
 ### Thruster
 
