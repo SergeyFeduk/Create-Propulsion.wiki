@@ -10,6 +10,8 @@ Create: Propulsion 0.2.0 and further versions add compatibility with ComputerCra
 | `float getFuelThrustMultiplier()`| Returns the thrust multiplier of the current fuel.       |
 | `float getFuelConsumptionMultiplier()` | Returns the fuel consumption multiplier of the current fuel. |
 
+> 0.2.1 and further versions also add IFluidHandler methods, such as tanks, pushFluid and pullFluid
+
 ---
 
 ### Optical Sensor
@@ -36,3 +38,10 @@ Create: Propulsion 0.2.0 and further versions add compatibility with ComputerCra
 | Method                       | Description                                                |
 |------------------------------|------------------------------------------------------------|
 | `void setPower(int power)`   | Set magnet power ([0–15]). Ignores redstone if ≠ 0.        |
+
+---
+
+### Physics Assembler
+| Method                       | Description                                                |
+|------------------------------|------------------------------------------------------------|
+| `void shipify()`             | Shipifies the region defined by inserted Assembly Gauge.   |
