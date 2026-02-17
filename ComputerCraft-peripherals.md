@@ -5,13 +5,15 @@ Create: Propulsion 0.2.0 and further versions add compatibility with ComputerCra
 | Method                           | Description                                                |
 |----------------------------------|------------------------------------------------------------|
 | `int getObstruction()`           | Returns empty blocks behind thruster (max 10).             |
-| `void setPower(int power)`       | Override thruster power ([0–15]). Ignores redstone if ≠ 0. |
+| `void setPower(float power)`     | Override thruster power [0-1].                             |
+| `float getPower()`               | Returns thruster power as percentage [0-1]                 |
 | `String getFuelName()`           | Returns the name of the fuel currently in thruster.        |
-| `float getFuelThrustMultiplier()`| Returns the thrust multiplier of the current fuel.       |
+| `float getFuelThrustMultiplier()`| Returns the thrust multiplier of the current fuel.         |
 | `float getFuelConsumptionMultiplier()` | Returns the fuel consumption multiplier of the current fuel. |
 
 > 0.2.1 and further versions also add IFluidHandler methods, such as tanks, pushFluid and pullFluid
-
+> Since 0.3.0 if peripheral is attached to thruster - control over thruster is possible only via peripheral methods
+> Creative Thruster peripheral is identical to normal Thruster peripheral except it does not have IFluidHandler methods.
 ---
 
 ### Optical Sensor
