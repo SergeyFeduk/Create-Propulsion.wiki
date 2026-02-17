@@ -1,6 +1,6 @@
 Version 0.3.0 of Create: Propulsion introduces a concept of dimension atmospheres. Properties of the atmosphere affects behavior of hot air balloons and propellers. 
 
-Below is a guide how to add an atmosphere for modded dimensions:
+Below is the guide how to add an atmosphere for modded dimensions:
 
 1) Create a data pack
 2) Add data/{mod_id}/atmospheres directory
