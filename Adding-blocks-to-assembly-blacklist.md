@@ -3,7 +3,7 @@ Here is a step by step guide how to do this:
 
 1) Create a data pack
 2) Add data/createpropulsion/assembly_blacklist directory
-3) Add a json file for your fuel (for example minecraft.json) that looks like this:
+3) Add a json file for your blacklist (for example minecraft.json) that looks like this:
 ```json
 {
     "blacklist": [
