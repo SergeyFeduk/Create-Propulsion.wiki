@@ -12,7 +12,9 @@ Create: Propulsion 0.2.0 and further versions add compatibility with ComputerCra
 | `float getFuelConsumptionMultiplier()` | Returns the fuel consumption multiplier of the current fuel. |
 
 > 0.2.1 and further versions also add IFluidHandler methods, such as tanks, pushFluid and pullFluid
+
 > Since 0.3.0 if peripheral is attached to thruster - control over thruster is possible only via peripheral methods
+
 > Creative Thruster peripheral is identical to normal Thruster peripheral except it does not have IFluidHandler methods.
 ---
 
