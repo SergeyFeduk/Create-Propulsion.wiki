@@ -49,3 +49,40 @@ Create: Propulsion 0.2.0 and further versions add compatibility with ComputerCra
 | Method                       | Description                                                |
 |------------------------------|------------------------------------------------------------|
 | `void shipify()`             | Shipifies the region defined by inserted Assembly Gauge.   |
+
+---
+
+### Stirling Engine
+| Method                             | Description                                                        |
+|------------------------------------|--------------------------------------------------------------------|
+| `int getRpm()`                     | Returns signed output RPM.                                         |
+| `void setActive(boolean active)`   | Activates or deactivates Stirling Engine, similarly to redstone.   |
+| `void setSpeed(int targetSpeed)`   | Sets output RPM. Accepted values are +-64, +-128, +-192, +-256.    |
+
+--- 
+
+### Redstone Transmission
+| Method                             | Description                                                                              |
+|------------------------------------|------------------------------------------------------------------------------------------|
+| `String getTransmissionMode()`     | Returns selected transmission mode.                                                      |
+| `setTransmissionMode(String mode)` | Sets transmission mode. Valid values are 'direct' or 'incremental'                       |
+| `int getShiftLevel()`              | Returns current shift level adjusted for selected mode.                                  |
+| `void setShiftLevel(int level)`    | Sets current shift level to passed value. Accepted value range depends on selected mode. |
+
+---
+
+### Tilt Adapter
+| Method                             | Description                                                                              |
+|------------------------------------|------------------------------------------------------------------------------------------|
+| `void setAngle(double target)`     | Sets target angle. Input value range is [-1; 1].                                         |
+| `void resetAngle()`                | Resets angle to zero.                                                                    |
+
+---
+
+### Hot Air Pump
+| Method                                                  | Description                                                                              |
+|---------------------------------------------------------|------------------------------------------------------------------------------------------|
+| `double getInjectionAmount()`                           | Returns injection amount of this pump.                                                   |
+| `double getHotAir()`                                    | Returns absolute hot air amount of the balloon.                                          |
+| `double getBalloonVolume()`                             | Returns absolute volume of the balloon.                                                  |
+| `double predictSteadyHotAir(Optional<Double> tolerance)`| Performs bisection-based prediction of the hot air amount for dHotAirAmount = 0.         |
